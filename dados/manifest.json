@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:10:14+00:00",
+ "atualizado": "2026-12-14T22:12:04+00:00",
  "arquivos": [
   {
    "nome": "Padronizacao.xlsx",
@@ -96,6 +96,12 @@
    "arquivo": "Relatorios_extraidos_2026-12-11_2209.xlsx.enc",
    "tipo": "dados",
    "sha": "6d3ee9adbfc7c9d2"
+  },
+  {
+   "nome": "Relatorios_extraidos_2026-12-14_2210.xlsx",
+   "arquivo": "Relatorios_extraidos_2026-12-14_2210.xlsx.enc",
+   "tipo": "dados",
+   "sha": "5029354a2172a409"
   }
  ]
 }
